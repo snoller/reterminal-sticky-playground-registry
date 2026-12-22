@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "hy-screen",
+  "name": "Hy Screen",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "productivity",
+  "mode": "flash",
+  "status": "beta",
+  "summary": "A second screen for Hy, the AI agent of HybridAI: it shows what your agents send and asks you their questions.",
+  "description": "Hy Screen turns Sticky into a second screen for Hy and other agents on the HybridAI platform. Agents send short documents (to-dos, an agenda, an outline) or a question with two to four answers; Sticky shows them in large, bold type and you answer with a tap or a key. It needs Wi-Fi and a HybridAI account, paired once with a short code.",
+  "author": {
+    "name": "HybridAI",
+    "url": "https://gethy.ai/second-screen/"
+  },
+  "origin": {
+    "name": "Hy Screen",
+    "url": "https://gethy.ai/second-screen/"
+  },
+  "source": {
+    "url": "https://github.com/HybridAIOne/zen-writer-firmware",
+    "license": "GPL-3.0-or-later"
+  },
+  "support": {
+    "url": "https://github.com/HybridAIOne/zen-writer-firmware/issues"
+  },
+  "documentationUrl": "https://github.com/HybridAIOne/zen-writer-firmware/blob/main/SECOND_SCREEN.md",
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "Needs Wi-Fi and a HybridAI account. A Bluetooth Low Energy keyboard is needed once, to type the pairing code; afterwards touch and the device buttons are enough."
+  },
+  "assets": {
+    "preview": "assets/preview.jpg",
+    "previewAlt": "Hy Screen on reTerminal Sticky in a stand: Hy's jellyfish mascot and “Hy Screen – Dein zweiter Bildschirm für Hy”"
+  },
+  "tags": [
+    "ai-agent",
+    "second-screen",
+    "touch",
+    "wifi"
+  ],
+  "flash": {
+    "versions": [
+      {
+        "version": "0.5.0",
+        "channel": "beta",
+        "manifestPath": "firmware/0.5.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Pairing",
+        "description": "Pair a Bluetooth keyboard once, press Esc, choose “HybridAI” and type the code from hybridai.one (Account – Paired devices – Device without a camera). Then the screen shows what Hy sends."
+      }
+    ]
+  }
+}

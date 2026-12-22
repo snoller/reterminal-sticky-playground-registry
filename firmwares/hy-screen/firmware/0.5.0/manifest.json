@@ -1,0 +1,36 @@
+{
+  "name": "Hy Screen",
+  "version": "0.5.0",
+  "flashSize": "16MB",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "bootloader.bin",
+          "offset": 0,
+          "size": 19968,
+          "sha256": "883bb1e4765f12902e56b4bb901d0504df2ea2396bba8d79a7b29ae87d4b3658"
+        },
+        {
+          "path": "partition-table.bin",
+          "offset": 32768,
+          "size": 3072,
+          "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+        },
+        {
+          "path": "otadata.bin",
+          "offset": 57344,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "path": "hy-screen.bin",
+          "offset": 65536,
+          "size": 2055152,
+          "sha256": "10e1f5afa1eb45e31b854bf2a0970154dfd1de82d2375351d7935c67cded3c6c"
+        }
+      ]
+    }
+  ]
+}
